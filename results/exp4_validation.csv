@@ -1,0 +1,5 @@
+gamma,r_below_S_when_q_pos,r_above_S_when_q_neg,r_between_bid_ask,all_passed
+0.1,True,True,True,True
+0.01,True,True,True,True
+0.1,True,True,True,True
+0.5,True,True,True,True

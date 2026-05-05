@@ -1,0 +1,7 @@
+Strategy,Spread,Mean Profit,Std Profit,Mean Final q,Std Final q,gamma
+Inventory,equation_faithful,68.23,9.05,0.15,5.13,0.01
+Symmetric,equation_faithful,68.62,13.0,0.04,8.3,0.01
+Inventory,equation_faithful,64.62,6.6,0.12,2.9,0.1
+Symmetric,equation_faithful,67.36,12.93,-0.01,8.42,0.1
+Inventory,equation_faithful,48.53,5.97,-0.09,2.01,0.5
+Symmetric,equation_faithful,58.42,11.7,-0.22,6.99,0.5

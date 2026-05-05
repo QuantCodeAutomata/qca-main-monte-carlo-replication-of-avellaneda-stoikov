@@ -1,0 +1,4 @@
+Strategy,Spread,Mean Profit,Std Profit,Mean Final q,Std Final q,gamma
+Appendix-GBM,appendix_natural,2.11,7.93,0.05,2.08,0.01
+Appendix-GBM,appendix_natural,1.46,3.11,0.02,1.36,0.1
+Appendix-GBM,appendix_natural,0.81,1.77,-0.06,1.09,0.5
